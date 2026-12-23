@@ -104,8 +104,5 @@ supreme-court-judgment-recommendation/
 └── README.md
 ```
 
-## License
-
-Add an appropriate license before distributing the project. Ensure you
-have permission to publish the judgment dataset or any included
-documents.
+📄 License
+This project was developed as part of an academic course project during the 5th semester of the BS Computer Science program at Salim Habib University. All rights reserved.
